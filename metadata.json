@@ -1,0 +1,6 @@
+{
+  "name": "GBVN School ERP",
+  "description": "Mobile ERP Application for Gayatri Bal Vidhya Niketan with single Admin management, role-restricted Teacher and Parent portals, attendance tracking, timetables, and notices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
